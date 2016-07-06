@@ -64,7 +64,7 @@ NOTES
         http://dfch.biz/biz/dfch/PS/Pester/Assertions/biz.dfch.PS.Pester.Assertions.psd1/
 
 
-# EXAMPLE 1
+EXAMPLE 1
 
 ``` powershell
     PS C:\># This script block will throw a 'System.DivideByZeroException'. The assertion
@@ -75,7 +75,7 @@ NOTES
     PS > { 1 / 0 } | Should ThrowException System.DivideByZeroException;
 ```
 
-# EXAMPLE 2
+EXAMPLE 2
 
 ``` powershell
 
@@ -89,7 +89,7 @@ NOTES
 ```
 
 
-# EXAMPLE 3
+EXAMPLE 3
 
 ``` powershell
     PS C:\># This script block will throw a 'System.DivideByZeroException'. The assertion
@@ -103,7 +103,7 @@ NOTES
 
 
 
-# EXAMPLE 4
+EXAMPLE 4
 
 ``` powershell
     PS C:\># This script block will throw a 'System.DivideByZeroException'. The assertion
