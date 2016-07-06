@@ -1,9 +1,18 @@
 # biz.dfch.PS.Pester.Assertions
 
-This wiki describes the several assertions in this PowerShell module.
+The `biz.dch.PS.Pester.Assertions` PowerShell module is an add-on to [`Pester`](https://github.com/pester/Pester) and defines custom assertions you can use in your regular Pester scripts.
+
+For a brief description on how to create custom assertions have a look at [Extending Pester for fun and profit](http://d.evops.co/?p=468).
 
 ## Usage
-You can install this module as any other regular PowerShell module. [`Pester`](https://github.com/pester/Pester) will automaticall load and detect the module, so you can use the assertions as described in the examples and wiki. Have a look at the tests as well to see the assertions in action.
+You can install this module as any other regular PowerShell module. [`Pester`](https://github.com/pester/Pester) will automatically load and detect the module, so you can use the assertions as described in the examples and wiki. Have a look at the tests as well to see the assertions in action.
+
+As we at d-fens use this module along with our other PowerShell modules it has some dependencies, such as:
+
+* [`biz.dfch.PS.System.Logging`](https://github.com/dfch/biz.dfch.PS.System.Logging)
+* [`biz.dfch.PS.System.Utilties`](https://github.com/dfch/biz.dfch.PS.System.Utilities)
+
+You can easily modify and remove the dependencies if you prefer to have a stand-alone version.
 
 ## Note
 Currently the Pester `Not` operator will **NOT** work with the `ThrowException` assertion as the logic in Pester does not seem to handle a *not aoccurring* exception and the Pester defined message templates cannot handle that. 
