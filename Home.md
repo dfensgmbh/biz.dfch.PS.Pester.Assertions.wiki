@@ -17,7 +17,7 @@ You can easily modify and remove the dependencies if you prefer to have a stand-
 ## Note
 Currently the Pester `Not` operator will **NOT** work with the `ThrowException` assertion as the logic in Pester does not seem to handle a *not aoccurring* exception and the Pester defined message templates cannot handle that. 
 
-Have a look at the test `ThrowExceptionWithoutExceptionShouldSucceedButActuallyFails` to see such a scenario.
+Have a look at the test [`ThrowExceptionWithoutExceptionShouldSucceedButActuallyFails`](https://github.com/dfensgmbh/biz.dfch.PS.Pester.Assertions/blob/develop/src/ThrowException.Tests.ps1#L74) to see such a scenario.
 
 ## Assertions
 
