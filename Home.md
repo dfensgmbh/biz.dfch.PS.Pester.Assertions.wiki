@@ -21,6 +21,8 @@ Have a look at the test [`ThrowExceptionWithoutExceptionShouldSucceedButActually
 
 In general you should avoid testing for a not occurring exception. You should better use `Should Not Throw` or use a custom `try/catch` block if you have to check for a specific exception that should *NOT* have been thrown.
 
+Also have a look at this [Pester discussion](https://github.com/pester/Pester/pull/514#issuecomment-230788134) for more information.
+
 ## Assertions
 
 * [[PesterThrowException]]
