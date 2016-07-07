@@ -22,3 +22,4 @@ Have a look at the test [`ThrowExceptionWithoutExceptionShouldSucceedButActually
 ## Assertions
 
 * [[PesterThrowException]]
+* [[PesterThrowDataServiceClientException]]
