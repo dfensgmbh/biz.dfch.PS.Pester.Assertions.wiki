@@ -22,4 +22,9 @@ Have a look at the test [`ThrowExceptionWithoutExceptionShouldSucceedButActually
 ## Assertions
 
 * [[PesterThrowException]]
+
+  This assertion lets you test for a specific exception by its type or partial type name.
+
 * [[PesterThrowDataServiceClientException]]
+
+  This assertion lets you test for a `DataServiceClientException` that may be nested inside another `Exception`. Within the exception you can test for a combination of `StatusCode` and/or `Message` (which is parsed as a regex).
