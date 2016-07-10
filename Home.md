@@ -32,3 +32,12 @@ Also have a look at this [Pester discussion](https://github.com/pester/Pester/pu
 * [[PesterThrowDataServiceClientException]]
 
   This assertion lets you test for a `DataServiceClientException` that may be nested inside another `Exception`. Within the exception you can test for a combination of `StatusCode` and/or `Message` (which is parsed as a regex).
+
+* [[PesterThrowErrorId]]
+
+  This assertion lets you test for a specific `FullyQualifiedErrorId` inside an `ErrorRecord` that may contain a regular expression. Among others it can be used in conjunction with [`Contract-Requires`](https://github.com/dfch/biz.dfch.PS.System.Logging/blob/master/src/Assert-IsTrue.ps1) and [`Contract-Assert`](https://github.com/dfch/biz.dfch.PS.System.Logging/blob/master/src/Assert-IsTrue.ps1) from the [biz.dfch.PS.System.Logging](https://github.com/dfch/biz.dfch.PS.System.Logging) module.
+  For more information on 'Code Contracts' for PowerShell see [Assert and Exception Logging made easy in PowerShell](https://d-fens.ch/2015/12/26/assert-and-exception-logging-made-easy-in-powershell/)
+
+* [[PesterThrowCategory]]
+
+  This assertion lets you test for a specific `CategoryInfo` inside an `ErrorRecord` that may contain a regular expression. Among others it can be used in conjunction with [`New-CustomErrorRecord`](https://github.com/dfch/biz.dfch.PS.System.Utilities/blob/master/src/New-CustomErrorRecord.ps1) from the [biz.dfch.PS.System.Utilities](https://github.com/dfch/biz.dfch.PS.System.Utilities) module.
