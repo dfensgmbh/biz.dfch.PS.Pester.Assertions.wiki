@@ -4,6 +4,8 @@ The `biz.dch.PS.Pester.Assertions` PowerShell module is an add-on to [`Pester`](
 
 For a brief description on how to create custom assertions have a look at [Extending Pester for fun and profit](http://d.evops.co/?p=468).
 
+For a quick introduction and the rationale behind it, have a look at [Improving Pester and Exception Assertion](https://d-fens.ch/2016/07/06/improving-pester-and-exception-assertion/).
+
 ## Usage
 You can install this module as any other regular PowerShell module. [`Pester`](https://github.com/pester/Pester) will automatically load and detect the module, so you can use the assertions as described in the examples and wiki. Have a look at the tests as well to see the assertions in action.
 
